@@ -5,6 +5,8 @@
 
 **每天的簽到，交給雲端。**
 
+<img src="docs/images/readme-banner.png" alt="巴哈姆特自動簽到 V2.2 專案主視覺" width="900">
+
 輕量化的巴哈姆特每日簽到工具，透過 GitHub Actions 執行排程，無須額外架設伺服器，也不必讓電腦持續開機。
 
 ![Version](https://img.shields.io/badge/version-v2.2.0--rc.1-147d80?style=flat-square)
