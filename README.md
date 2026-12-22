@@ -5,6 +5,8 @@
 
 **每天的簽到，交給雲端。**
 
+<img src="docs/images/readme-banner.png" alt="巴哈姆特自動簽到 V2.2 專案主視覺" width="900">
+
 輕量化的巴哈姆特每日簽到工具，透過 GitHub Actions 執行排程，無須額外架設伺服器，也不必讓電腦持續開機。
 
 ![Version](https://img.shields.io/badge/version-v2.2.0--rc.1-147d80?style=flat-square)
@@ -16,7 +18,7 @@
 
 [專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
-<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
+<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/support/"><img src="https://img.shields.io/badge/%E2%98%95%20%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="☕ 請作者喝咖啡" height="42"></a>
 
 </div>
 
