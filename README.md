@@ -22,6 +22,12 @@
 
 </div>
 
+<div align="center">
+
+[![開發者實際簽到統計（已驗證日數、最後驗證時間）](docs/assets/signin-stats.svg)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/#signin-stats-title)
+
+</div>
+
 > **V2.2.0-rc.1｜Public Preview**
 >
 > 本專案為非官方工具，提供一般帳密登入及選擇性 TOTP 兩步驟驗證。此版本仍處於 Release Candidate（RC）階段，並非正式穩定版；使用前請先閱讀安全政策與部署指南。
