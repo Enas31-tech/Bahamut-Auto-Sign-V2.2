@@ -22,11 +22,15 @@
 
 </div>
 
+<!-- PERSONAL_SIGNIN_STATS_START -->
 <div align="center">
 
 [![開發者實際簽到統計（已驗證日數、最後驗證時間）](docs/assets/signin-stats.svg)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/#signin-stats-title)
 
 </div>
+
+> 此為公開範本維護者的統計。建立私人執行庫後，首次簽到工作流程將在此處改為自己的統計；請勿將私人紀錄庫公開。
+<!-- PERSONAL_SIGNIN_STATS_END -->
 
 > **V2.2.0-rc.1｜Public Preview**
 >
