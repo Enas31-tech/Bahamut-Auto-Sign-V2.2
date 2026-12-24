@@ -21,3 +21,9 @@ English: After rights clearance, update the existing public source repository th
 ## 專案網站（GitHub Pages）
 
 公開來源庫名稱預設 `Bahamut-Auto-Sign-V2.2`。在 Settings → Pages 選擇 Deploy from a branch、main、/docs，按 Save。首頁預期為 https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/ ，支持頁為 /support/。如果使用其他庫名，須同步修改 README 及 docs 網站的絕對連結。範本入口須於 Settings → General 勾選 Template repository 後才可使用。首次發布前請核對 PayPal 收款資訊；付款頁及外部圖片的實際內容、收款資訊與授權尚待維護者核對。公開庫不得設定巴哈帳密，私人使用者無須啟用 Pages。
+
+## 私人執行庫的個人簽到統計
+
+從新版範本建立私人庫後，初始 README 的維護者統計會在首次簽到工作流程（即使沒有可驗證紀錄）自動替換為自己的私人統計。之後按既有排程更新，不需要新增 Secrets、權限或 Pages。統計只來源於本庫 `signin-state.json` 的已驗證日期，並非巴哈帳號全部歷史。
+
+既有私人庫不會自動取得新版程式。若要啟用，先核對差異與備份資料，再更新 `baha/readme_stats.py` 和 `.github/workflows/actions.yml` 中的個人統計步驟及 checkout、save_records step ID；保留自己的登入流程與既有工作流程。README 可將希望更新的唯一區塊置於 `<!-- PERSONAL_SIGNIN_STATS_START -->` 與 `<!-- PERSONAL_SIGNIN_STATS_END -->` 之間，亦支援原封未動的舊版維護者統計卡。勿複製公開或其他私人庫的帳本；不可將私人統計庫改為公開。標記缺少或重複時程式不會改寫 README，請人工修復標記後再執行。
