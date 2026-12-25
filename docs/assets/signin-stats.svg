@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" role="img" aria-labelledby="title desc">
 <title id="title">開發者實際簽到統計</title>
-<desc id="desc">自動簽到成功 14 天，已驗證 17 天，連續驗證 17 天；最後驗證 2026/12/25 03:59（台灣時間）。</desc>
+<desc id="desc">自動簽到成功 15 天，已驗證 18 天，連續驗證 18 天；最後驗證 2026/12/26 03:50（台灣時間）。</desc>
 <rect x="1" y="1" width="898" height="234" rx="20" fill="#f4f8f7" stroke="#dce8e4"/>
 <g font-family="system-ui, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" fill="#193b3b">
 <text x="30" y="36" font-size="23" font-weight="700">開發者實際簽到統計</text>
@@ -8,9 +8,9 @@
 <rect x="30" y="76" width="266" height="102" rx="12" fill="#ffffff" stroke="#dce8e4"/>
 <rect x="317" y="76" width="266" height="102" rx="12" fill="#ffffff" stroke="#dce8e4"/>
 <rect x="604" y="76" width="266" height="102" rx="12" fill="#ffffff" stroke="#dce8e4"/>
-<text x="46" y="105" font-size="17" font-weight="600">自動簽到成功</text><text x="46" y="151" font-size="33" font-weight="800" fill="#147d70">14 天</text>
-<text x="333" y="105" font-size="17" font-weight="600">已驗證簽到</text><text x="333" y="151" font-size="33" font-weight="800" fill="#147d70">17 天</text>
-<text x="620" y="105" font-size="17" font-weight="600">連續驗證天數</text><text x="620" y="151" font-size="33" font-weight="800" fill="#147d70">17 天</text>
-<text x="30" y="207" font-size="15" fill="#46635f">最後驗證：2026/12/25 03:59（台灣時間） · 超過 48 小時請視為待同步</text>
+<text x="46" y="105" font-size="17" font-weight="600">自動簽到成功</text><text x="46" y="151" font-size="33" font-weight="800" fill="#147d70">15 天</text>
+<text x="333" y="105" font-size="17" font-weight="600">已驗證簽到</text><text x="333" y="151" font-size="33" font-weight="800" fill="#147d70">18 天</text>
+<text x="620" y="105" font-size="17" font-weight="600">連續驗證天數</text><text x="620" y="151" font-size="33" font-weight="800" fill="#147d70">18 天</text>
+<text x="30" y="207" font-size="15" fill="#46635f">最後驗證：2026/12/26 03:50（台灣時間） · 超過 48 小時請視為待同步</text>
 </g>
 </svg>
